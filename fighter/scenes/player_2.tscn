@@ -135,7 +135,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_l6tho"]
-size = Vector2(15.5, 43)
+size = Vector2(15.5, 41)
 
 [node name="player_2" type="CharacterBody2D" unique_id=293751430]
 script = ExtResource("1_l6tho")
@@ -143,13 +143,11 @@ script = ExtResource("1_l6tho")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=134382182]
 position = Vector2(2, -31)
 sprite_frames = SubResource("SpriteFrames_knvoh")
-animation = &"punch"
+animation = &"idle"
 autoplay = "idle"
-frame = 2
-frame_progress = 1.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1681505128]
-position = Vector2(-0.75, -22.5)
+position = Vector2(-0.75, -21.5)
 shape = SubResource("RectangleShape2D_l6tho")
 
 [connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
