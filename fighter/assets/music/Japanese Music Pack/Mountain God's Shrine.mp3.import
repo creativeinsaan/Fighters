@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ctywb786ilg4c"
+path="res://.godot/imported/Mountain God's Shrine.mp3-360ee425c4f40f876a3c59bdce0b8b4b.mp3str"
+
+[deps]
+
+source_file="res://assets/music/Japanese Music Pack/Mountain God's Shrine.mp3"
+dest_files=["res://.godot/imported/Mountain God's Shrine.mp3-360ee425c4f40f876a3c59bdce0b8b4b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

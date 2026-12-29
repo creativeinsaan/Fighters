@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cm5pv7vwew3mf"
+path="res://.godot/imported/Dream Sakura_Loop.ogg-97a624e3dec9dc86635b964ed02e0828.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/music/Japanese Music Pack/Dream Sakura_Loop.ogg"
+dest_files=["res://.godot/imported/Dream Sakura_Loop.ogg-97a624e3dec9dc86635b964ed02e0828.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

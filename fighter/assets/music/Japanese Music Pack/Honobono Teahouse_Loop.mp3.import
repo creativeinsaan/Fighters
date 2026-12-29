@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://drwpr8l0usoc2"
+path="res://.godot/imported/Honobono Teahouse_Loop.mp3-91fa2ac4b6c38ba491c04335c99f41ed.mp3str"
+
+[deps]
+
+source_file="res://assets/music/Japanese Music Pack/Honobono Teahouse_Loop.mp3"
+dest_files=["res://.godot/imported/Honobono Teahouse_Loop.mp3-91fa2ac4b6c38ba491c04335c99f41ed.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

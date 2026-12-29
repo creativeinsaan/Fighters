@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cl74elnmtsf8w"
+path="res://.godot/imported/Moonlight Japanese Harp.mp3-a3991a6f869e812b77e90b21d7fab047.mp3str"
+
+[deps]
+
+source_file="res://assets/music/Japanese Music Pack/Moonlight Japanese Harp.mp3"
+dest_files=["res://.godot/imported/Moonlight Japanese Harp.mp3-a3991a6f869e812b77e90b21d7fab047.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

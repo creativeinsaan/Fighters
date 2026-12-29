@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bntlhxeoqowen"
+path="res://.godot/imported/Mountain God's Shrine_Loop.ogg-c6ac9dc7073816f5a04a254ef23cfff5.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/music/Japanese Music Pack/Mountain God's Shrine_Loop.ogg"
+dest_files=["res://.godot/imported/Mountain God's Shrine_Loop.ogg-c6ac9dc7073816f5a04a254ef23cfff5.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

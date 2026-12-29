@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cnd53l3t55dgk"
+path="res://.godot/imported/Dream Sakura-remix.mp3-ff84f466365f73060ca2359b8085f00a.mp3str"
+
+[deps]
+
+source_file="res://assets/music/Japanese Music Pack/Dream Sakura-remix.mp3"
+dest_files=["res://.godot/imported/Dream Sakura-remix.mp3-ff84f466365f73060ca2359b8085f00a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

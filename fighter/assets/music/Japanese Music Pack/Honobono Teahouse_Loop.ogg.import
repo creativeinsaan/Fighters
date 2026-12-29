@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bnvhli5vi4yr"
+path="res://.godot/imported/Honobono Teahouse_Loop.ogg-89bbde4edcdd65484fe0fff2c0124d0f.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/music/Japanese Music Pack/Honobono Teahouse_Loop.ogg"
+dest_files=["res://.godot/imported/Honobono Teahouse_Loop.ogg-89bbde4edcdd65484fe0fff2c0124d0f.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
