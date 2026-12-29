@@ -333,7 +333,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rfmnd"]
-size = Vector2(13, 46)
+size = Vector2(15, 44)
 
 [node name="player_1" type="CharacterBody2D" unique_id=153383333]
 script = ExtResource("1_7m5b5")
@@ -341,11 +341,11 @@ script = ExtResource("1_7m5b5")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=162464063]
 position = Vector2(-1, -31)
 sprite_frames = SubResource("SpriteFrames_svowc")
-animation = &"punch"
+animation = &"idle"
 autoplay = "idle"
-frame = 2
-frame_progress = 1.0
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=9400040]
-position = Vector2(-4.5, -22)
+[node name="idlecollider" type="CollisionShape2D" parent="." unique_id=9400040]
+position = Vector2(-3.5, -21)
 shape = SubResource("RectangleShape2D_rfmnd")
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
