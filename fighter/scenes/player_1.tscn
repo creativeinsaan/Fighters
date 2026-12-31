@@ -199,15 +199,46 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rfmnd"]
 size = Vector2(15, 42)
 
+[sub_resource type="Animation" id="Animation_f2c3w"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("punch/CollisionShape2D:disabled")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
 [sub_resource type="Animation" id="Animation_7m5b5"]
 resource_name = "punch"
 length = 0.15
 step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("punch/CollisionShape2D:disabled")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_xfu11"]
 _data = {
+&"RESET": SubResource("Animation_f2c3w"),
 &"punch": SubResource("Animation_7m5b5")
 }
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f2c3w"]
+size = Vector2(17, 4)
 
 [node name="player_1" type="CharacterBody2D" unique_id=153383333]
 script = ExtResource("1_7m5b5")
@@ -215,8 +246,10 @@ script = ExtResource("1_7m5b5")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=162464063]
 position = Vector2(-1, -31)
 sprite_frames = SubResource("SpriteFrames_svowc")
-animation = &"jump"
+animation = &"punch"
 autoplay = "idle"
+frame = 2
+frame_progress = 1.0
 
 [node name="idlecollider" type="CollisionShape2D" parent="." unique_id=9400040]
 position = Vector2(-3.5, -20)
@@ -225,6 +258,13 @@ shape = SubResource("RectangleShape2D_rfmnd")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1882621989]
 libraries/ = SubResource("AnimationLibrary_xfu11")
 
-[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1994673740]
+[node name="punch" type="Area2D" parent="." unique_id=1489004657]
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="punch" unique_id=1010574358]
+position = Vector2(23.5, -33)
+shape = SubResource("RectangleShape2D_f2c3w")
+disabled = true
 
 [connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
+[connection signal="body_entered" from="punch" to="." method="_on_punch_body_entered"]

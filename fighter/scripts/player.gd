@@ -5,6 +5,7 @@ const SPEED = 120
 const JUMP_VELOCITY = -300.0
 
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
+@onready var animation_player: AnimationPlayer = $AnimationPlayer
 
 func _physics_process(delta: float) -> void:
 	var direction := Input.get_axis("1_left", "1_right")
@@ -23,6 +24,7 @@ func _physics_process(delta: float) -> void:
 	
 	if Input.is_action_just_pressed("1_punch"):
 		punching = true
+		animation_player.play("punch")
 		animated_sprite.play("punch")
 	
 	if direction > 0:
@@ -42,3 +44,7 @@ func _physics_process(delta: float) -> void:
 
 func _on_animated_sprite_2d_animation_finished() -> void:
 	punching = false
+
+
+func _on_punch_body_entered(body: Node2D) -> void:
+	print("hit")
