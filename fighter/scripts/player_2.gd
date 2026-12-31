@@ -1,5 +1,6 @@
 extends CharacterBody2D
 
+var punching := false
 const SPEED = 120
 const JUMP_VELOCITY = -300.0
 
@@ -9,7 +10,7 @@ func _physics_process(delta: float) -> void:
 	var direction := Input.get_axis("2_left", "2_right")
 	if not is_on_floor():
 		velocity += get_gravity() * delta
-	else:
+	elif not punching:
 		if direction:
 			animated_sprite.play("walk")
 		else:
@@ -19,10 +20,14 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_just_pressed("2_jump") and is_on_floor():
 		velocity.y = JUMP_VELOCITY
 	
-	if direction > 0:
-		animated_sprite.flip_h = true
-	elif direction < 0:
+	if direction < 0:
 		animated_sprite.flip_h = false
+	elif direction > 0:
+		animated_sprite.flip_h = true
+		
+	if Input.is_action_just_pressed("2_punch"):
+		punching = true
+		animated_sprite.play("punch")
 	
 	if direction:
 		velocity.x = direction * SPEED
@@ -30,3 +35,7 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 
 	move_and_slide()
+
+
+func _on_animated_sprite_2d_animation_finished() -> void:
+	punching = false

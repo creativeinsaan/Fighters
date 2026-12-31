@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c3xobmj0dqjm"]
+
+[ext_resource type="AudioStream" uid="uid://chrbq76roxa7k" path="res://assets/music/Japanese Music Pack/Shamisen Samurai Rock_Loop.ogg" id="1_bkp1e"]
+
+[node name="background" type="AudioStreamPlayer2D" unique_id=2125524328]
+stream = ExtResource("1_bkp1e")
+autoplay = true
+bus = &"Background"
