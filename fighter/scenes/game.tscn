@@ -1,9 +1,11 @@
 [gd_scene format=3 uid="uid://d1ns2ciumbnh3"]
 
+[ext_resource type="Script" uid="uid://b1yd65xdwlipi" path="res://scripts/game.gd" id="1_p57ef"]
 [ext_resource type="PackedScene" uid="uid://4r3642h6fkdw" path="res://scenes/player_1.tscn" id="1_uwrxv"]
 [ext_resource type="PackedScene" uid="uid://b6xwr8eebii66" path="res://scenes/player_2.tscn" id="2_yqjtg"]
 [ext_resource type="Texture2D" uid="uid://dtoaej5vqc0fh" path="res://assets/sprites/background/Tileset/world_tileset.png" id="3_lnu2h"]
 [ext_resource type="FontFile" uid="uid://dwo504lpcbwg5" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="4_lbhrr"]
+[ext_resource type="PackedScene" uid="uid://d8v4bxfdlie2" path="res://scenes/healthbar.tscn" id="5_iywne"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_v7tvf"]
 texture = ExtResource("3_lnu2h")
@@ -139,6 +141,7 @@ physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_v7tvf")
 
 [node name="game" type="Node2D" unique_id=1391287352]
+script = ExtResource("1_p57ef")
 
 [node name="TileMap" type="TileMap" parent="." unique_id=1049864173]
 tile_set = SubResource("TileSet_0mr0g")
@@ -173,3 +176,15 @@ position = Vector2(-56, 55)
 
 [node name="player_2" parent="players" unique_id=293751430 instance=ExtResource("2_yqjtg")]
 position = Vector2(158, 55)
+
+[node name="healthbar 1" parent="." unique_id=346868080 instance=ExtResource("5_iywne")]
+offset_left = -98.0
+offset_top = -15.0
+offset_right = -68.0
+offset_bottom = -11.0
+
+[node name="healthbar2" parent="." unique_id=1654279231 instance=ExtResource("5_iywne")]
+offset_left = 90.0
+offset_top = -16.0
+offset_right = 190.0
+offset_bottom = -8.0

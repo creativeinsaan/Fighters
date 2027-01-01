@@ -4,4 +4,4 @@ extends Control
 @onready var health: ColorRect = $health
 
 func refresh(current_health : int) -> void:
-	health.scale.x = (current_health/200)*30
+	health.scale.x = current_health/2

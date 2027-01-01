@@ -56,3 +56,4 @@ func _on_punch_body_entered(body: Node2D) -> void:
 		boy_health -= 10
 	else:
 		deadlabel.text = "KERALA SIRR!! 100% LITERACY SIRRR"
+	print("boy's health : ", boy_health)
