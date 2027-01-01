@@ -3,6 +3,7 @@ extends CharacterBody2D
 var punching := false
 const SPEED = 120
 const JUMP_VELOCITY = -300.0
+var girl_health := 200
 
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
@@ -29,6 +30,8 @@ func _physics_process(delta: float) -> void:
 		
 	if Input.is_action_just_pressed("2_punch"):
 		punching = true
+		girl_health -= 10
+		print("girl's health = ", girl_health)
 		animation_player.play("punch")
 		animated_sprite.play("punch")
 	

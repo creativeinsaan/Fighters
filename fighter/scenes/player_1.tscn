@@ -276,6 +276,7 @@ shape = SubResource("RectangleShape2D_rfmnd")
 libraries/ = SubResource("AnimationLibrary_xfu11")
 
 [node name="punch" type="Area2D" parent="." unique_id=1489004657]
+collision_layer = 2
 collision_mask = 4
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="punch" unique_id=1010574358]
