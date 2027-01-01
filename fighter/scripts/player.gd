@@ -8,6 +8,7 @@ var boy_health := 200
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var audio_stream_player_2d: AudioStreamPlayer2D = $AudioStreamPlayer2D
+@onready var deadlabel: Label = %dead
 
 func _physics_process(delta: float) -> void:
 	var direction := Input.get_axis("1_left", "1_right")
@@ -52,4 +53,6 @@ func _on_punch_body_entered(body: Node2D) -> void:
 	audio_stream_player_2d.play()
 	if boy_health:
 		boy_health -= 10
+	else:
+		deadlabel.text = "KERALA SIRR!! 100% LITERACY SIRRR"
 	print("boy's health = ", boy_health)
