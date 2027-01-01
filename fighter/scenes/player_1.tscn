@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dncgchb1nulkw" path="res://scripts/player.gd" id="1_7m5b5"]
 [ext_resource type="Texture2D" uid="uid://ugw5fa1kghi4" path="res://assets/sprites/characters/Spritesheets/Brawler Girl/hurt.png" id="2_7m5b5"]
+[ext_resource type="PackedScene" uid="uid://d8v4bxfdlie2" path="res://scenes/healthbar.tscn" id="2_qgfdq"]
 [ext_resource type="Texture2D" uid="uid://bjtohjyx1oo4d" path="res://assets/sprites/characters/Spritesheets/Brawler Girl/idle.png" id="3_xfu11"]
 [ext_resource type="Texture2D" uid="uid://cwhat76ji637u" path="res://assets/sprites/characters/Spritesheets/Brawler Girl/jump.png" id="5_3wjnj"]
 [ext_resource type="AudioStream" uid="uid://cu57r5svmu32c" path="res://assets/sounds/boy hurt.mp3" id="7_jkihx"]
@@ -259,6 +260,12 @@ size = Vector2(17, 4)
 collision_layer = 2
 collision_mask = 5
 script = ExtResource("1_7m5b5")
+
+[node name="healthbar" parent="." unique_id=346868080 instance=ExtResource("2_qgfdq")]
+offset_left = -15.0
+offset_top = -54.0
+offset_right = 15.0
+offset_bottom = -50.0
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=162464063]
 position = Vector2(-1, -31)
