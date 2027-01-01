@@ -60,6 +60,14 @@ region = Rect2(96, 0, 96, 63)
 atlas = ExtResource("8_61r2x")
 region = Rect2(192, 0, 96, 63)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_jkihx"]
+atlas = ExtResource("8_61r2x")
+region = Rect2(96, 0, 96, 63)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qgfdq"]
+atlas = ExtResource("8_61r2x")
+region = Rect2(0, 0, 96, 63)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_pafdq"]
 atlas = ExtResource("9_8o4l0")
 region = Rect2(0, 0, 96, 63)
@@ -156,6 +164,12 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_w6ptr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jkihx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qgfdq")
 }],
 "loop": 0,
 "name": &"punch",
@@ -217,7 +231,7 @@ tracks/0/keys = {
 
 [sub_resource type="Animation" id="Animation_7m5b5"]
 resource_name = "punch"
-length = 0.15
+length = 0.3
 step = 0.05
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -226,10 +240,10 @@ tracks/0/path = NodePath("punch/CollisionShape2D:disabled")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.15),
-"transitions": PackedFloat32Array(1, 1),
+"times": PackedFloat32Array(0, 0.15, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1),
 "update": 1,
-"values": [true, false]
+"values": [true, false, true]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_xfu11"]
@@ -242,6 +256,7 @@ _data = {
 size = Vector2(17, 4)
 
 [node name="player_1" type="CharacterBody2D" unique_id=153383333]
+collision_mask = 2
 script = ExtResource("1_7m5b5")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=162464063]
@@ -249,7 +264,7 @@ position = Vector2(-1, -31)
 sprite_frames = SubResource("SpriteFrames_svowc")
 animation = &"punch"
 autoplay = "idle"
-frame = 2
+frame = 4
 frame_progress = 1.0
 
 [node name="idlecollider" type="CollisionShape2D" parent="." unique_id=9400040]
