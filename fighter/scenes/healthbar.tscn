@@ -1,10 +1,13 @@
 [gd_scene format=3 uid="uid://d8v4bxfdlie2"]
 
+[ext_resource type="Script" uid="uid://pp3wcj3ecrf8" path="res://scripts/healthbar.gd" id="1_8wl12"]
+
 [node name="healthbar" type="Control" unique_id=346868080]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 30.0
 offset_bottom = 4.0
+script = ExtResource("1_8wl12")
 
 [node name="whitebg" type="ColorRect" parent="." unique_id=685567318]
 layout_mode = 0
