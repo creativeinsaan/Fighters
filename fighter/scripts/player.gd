@@ -26,8 +26,6 @@ func _physics_process(delta: float) -> void:
 	
 	if Input.is_action_just_pressed("1_punch"):
 		punching = true
-		boy_health -= 10
-		print("boy's health = ", boy_health)
 		animation_player.play("punch")
 		animated_sprite.play("punch")
 	
@@ -52,3 +50,6 @@ func _on_animated_sprite_2d_animation_finished() -> void:
 
 func _on_punch_body_entered(body: Node2D) -> void:
 	audio_stream_player_2d.play()
+	if boy_health:
+		boy_health -= 10
+	print("boy's health = ", boy_health)
