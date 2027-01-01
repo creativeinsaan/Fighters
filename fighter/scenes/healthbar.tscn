@@ -9,11 +9,12 @@ offset_right = 100.0
 offset_bottom = 8.0
 script = ExtResource("1_8wl12")
 
-[node name="whitebg" type="ColorRect" parent="." unique_id=685567318]
+[node name="bg" type="ColorRect" parent="." unique_id=685567318]
 layout_mode = 0
 offset_right = 1.0
 offset_bottom = 8.0
 scale = Vector2(100, 1)
+color = Color(0.278125, 0.00720881, 0, 1)
 
 [node name="health" type="ColorRect" parent="." unique_id=6069814]
 layout_mode = 0

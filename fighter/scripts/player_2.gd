@@ -3,13 +3,16 @@ extends CharacterBody2D
 var punching := false
 const SPEED = 120
 const JUMP_VELOCITY = -300.0
-var girl_health := 200
+var health := 200
 var hurt := false
 
 @onready var boy: AnimatedSprite2D = $AnimatedSprite2D
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var audio_stream_player_2d: AudioStreamPlayer2D = $AudioStreamPlayer2D
 @onready var deadlabel: Label = %dead
+
+signal health_changed(new_health: int)
+signal ded
 
 func _physics_process(delta: float) -> void:
 	var direction := Input.get_axis("2_left", "2_right")
@@ -45,12 +48,18 @@ func _physics_process(delta: float) -> void:
 
 func _on_animated_sprite_2d_animation_finished() -> void:
 	punching = false
+	hurt = false
 
 
 func _on_punch_body_entered(body: Node2D) -> void:
-	audio_stream_player_2d.play()
-	if girl_health:
-		girl_health -= 10
-	else:
-		deadlabel.text = "HARYANVI FOR THE WIN"
-	print("girl's health = ", girl_health)
+	if body.has_method("take_damage"):
+		audio_stream_player_2d.play()
+		body.take_damage(10)
+
+func take_damage(amount: int) -> void:
+	hurt = true
+	health = max(health - amount, 0)
+	health_changed.emit(health)
+	boy.play("hurt")
+	if health == 0:
+		ded.emit()

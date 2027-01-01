@@ -15,14 +15,6 @@ region = Rect2(0, 0, 96, 63)
 atlas = ExtResource("2_0mr0g")
 region = Rect2(96, 0, 96, 63)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_b2c7a"]
-atlas = ExtResource("2_0mr0g")
-region = Rect2(192, 0, 96, 63)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_x4ukj"]
-atlas = ExtResource("2_0mr0g")
-region = Rect2(288, 0, 96, 63)
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_yjax8"]
 atlas = ExtResource("2_s551d")
 region = Rect2(0, 0, 96, 63)
@@ -83,12 +75,6 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ne6jw")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_b2c7a")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_x4ukj")
 }],
 "loop": 0,
 "name": &"hurt",
@@ -201,9 +187,9 @@ script = ExtResource("1_l6tho")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=134382182]
 position = Vector2(2, -31)
 sprite_frames = SubResource("SpriteFrames_knvoh")
-animation = &"punch"
+animation = &"hurt"
 autoplay = "idle"
-frame = 4
+frame = 1
 frame_progress = 1.0
 
 [node name="idlecollider" type="CollisionShape2D" parent="." unique_id=1681505128]

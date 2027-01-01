@@ -1,7 +1,6 @@
 extends Control
 
-@onready var whitebg: ColorRect = $whitebg
 @onready var health: ColorRect = $health
 
 func refresh(current_health : int) -> void:
-	health.scale.x = current_health/2
+	health.scale.x = clampf((current_health/2.0), 0.0, 100.0)

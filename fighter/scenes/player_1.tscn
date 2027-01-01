@@ -263,10 +263,8 @@ script = ExtResource("1_7m5b5")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=162464063]
 position = Vector2(-1, -31)
 sprite_frames = SubResource("SpriteFrames_svowc")
-animation = &"punch"
+animation = &"hurt"
 autoplay = "idle"
-frame = 4
-frame_progress = 1.0
 
 [node name="idlecollider" type="CollisionShape2D" parent="." unique_id=9400040]
 position = Vector2(-3.5, -20)
