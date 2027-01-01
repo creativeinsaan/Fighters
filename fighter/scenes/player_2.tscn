@@ -194,7 +194,8 @@ _data = {
 size = Vector2(20, 4)
 
 [node name="player_2" type="CharacterBody2D" unique_id=293751430]
-collision_layer = 2
+collision_layer = 4
+collision_mask = 3
 script = ExtResource("1_l6tho")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=134382182]
@@ -215,6 +216,7 @@ libraries/ = SubResource("AnimationLibrary_v7tvf")
 [node name="punch" type="Area2D" parent="." unique_id=1374939373]
 position = Vector2(-0.75, -21.5)
 collision_layer = 2
+collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="punch" unique_id=1453259238]
 position = Vector2(-22.25, -11.5)
